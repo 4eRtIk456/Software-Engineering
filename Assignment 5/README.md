@@ -1,0 +1,50 @@
+# Expense Split CLI (`expense-split-cli`)
+
+A lightweight command-line expense tracker and bill-splitting utility built with standard Python.
+
+## Overview
+`expense-split-cli` calculates total expenses from a structured JSON file and calculates individual splits among participants using exact decimal arithmetic (`decimal.Decimal` with `ROUND_HALF_UP`). It supports equal splits and a weighted splitting mode where the primary participant pays a double share (`weighted_double_first`).
+
+## Requirements & Setup
+- Python 3.8 or higher.
+- No third-party dependencies required (Standard Library only).
+
+To verify requirements:
+```bash
+python3 -m pip install -r requirements.txt
+```
+
+## Usage
+Run the CLI using Python's module syntax:
+
+### 1. Equal Split Mode (Default)
+```bash
+python3 -m src.cli --file sample_expenses.json --split-by "Alex,Sam" --mode equal
+```
+
+### 2. Weighted Double-First Mode
+```bash
+python3 -m src.cli --file sample_expenses.json --split-by "Alex,Sam" --mode weighted_double_first
+```
+
+### CLI Arguments
+- `--file`: Path to the JSON file containing expense records.
+- `--split-by`: Comma-separated list of participant names (e.g., `Alex,Sam`).
+- `--mode`: Splitting mode, either `equal` (default) or `weighted_double_first`.
+
+## Running Tests
+Run the unit test suite using Python's built-in `unittest` runner:
+```bash
+python3 -m unittest discover -s tests
+```
+
+To run a specific test file:
+```bash
+python3 -m unittest tests/test_calculator.py
+```
+
+## Syntax & Bytecode Compilation Check
+To verify syntax across all source and test files:
+```bash
+python3 -m py_compile src/*.py tests/*.py
+```
