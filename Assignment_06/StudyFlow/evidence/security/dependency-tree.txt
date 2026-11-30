@@ -1,0 +1,5 @@
+﻿studyflow@0.1.0 D:\KBTU\SE\Software-Engineering\Assignment_06\StudyFlow\code-based
+`-- @playwright/test@1.65.1
+  `-- playwright@1.65.1
+    `-- playwright-core@1.65.1
+
