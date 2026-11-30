@@ -2,7 +2,7 @@
 
 **Student:** Kim Alina
 **Student ID:** 24B031051
-**Group:** pending
+**Group:** Tuesday, 13:00-16:00
 **Repository:** [4eRtIk456/Software-Engineering](https://github.com/4eRtIk456/Software-Engineering)
 
 ## Application overview
