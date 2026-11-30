@@ -1,1 +1,0 @@
-"""Expense Split CLI package."""
