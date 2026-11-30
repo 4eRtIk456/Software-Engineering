@@ -1,0 +1,183 @@
+﻿node.exe : [WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:28] "GET / HTTP/1.1" 200 -
+строка:1 знак:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([WebServer] 127...HTTP/1.1" 200 -:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+
+Running 19 tests using 1 worker
+
+[1/19] browser-tests\common.spec.js:35:3 › CT01: deadline 0 creates a Urgent task
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET /logic.js HTTP/1.1" 200 -
+
+[2/19] browser-tests\common.spec.js:35:3 › CT02: deadline 1 creates a Urgent task
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET /logic.js HTTP/1.1" 200 -
+
+[3/19] browser-tests\common.spec.js:35:3 › CT03: deadline 2 creates a High task
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET /logic.js HTTP/1.1" 200 -
+
+[4/19] browser-tests\common.spec.js:35:3 › CT04: deadline 3 creates a High task
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:30] "GET /logic.js HTTP/1.1" 200 -
+
+[5/19] browser-tests\common.spec.js:35:3 › CT05: deadline 4 creates a Medium task
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET /logic.js HTTP/1.1" 200 -
+
+[6/19] browser-tests\common.spec.js:35:3 › CT06: deadline 7 creates a Medium task
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET /style.css HTTP/1.1" 200 -
+
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET /app.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET /logic.js HTTP/1.1" 200 -
+
+[7/19] browser-tests\common.spec.js:35:3 › CT07: deadline 8 creates a Low task
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET /logic.js HTTP/1.1" 200 -
+
+[8/19] browser-tests\common.spec.js:35:3 › CT08: deadline 365 creates a Low task
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET /logic.js HTTP/1.1" 200 -
+
+[9/19] browser-tests\common.spec.js:56:3 › CT09: invalid submission preserves task list and counters
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:31] "GET / HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:32] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:32] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:32] "GET /logic.js HTTP/1.1" 200 -
+
+[10/19] browser-tests\common.spec.js:56:3 › CT10: invalid submission preserves task list and counters
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:32] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:32] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:32] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:32] "GET /logic.js HTTP/1.1" 200 -
+
+[11/19] browser-tests\common.spec.js:56:3 › CT11: invalid submission preserves task list and counters
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:32] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:32] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:32] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:32] "GET /logic.js HTTP/1.1" 200 -
+
+[12/19] browser-tests\common.spec.js:56:3 › CT12: invalid submission preserves task list and counters
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:32] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:32] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:32] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:32] "GET /logic.js HTTP/1.1" 200 -
+
+[13/19] browser-tests\common.spec.js:56:3 › CT13: invalid submission preserves task list and counters
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:33] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:33] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:33] "GET /app.js HTTP/1.1" 200 -
+
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:33] "GET /logic.js HTTP/1.1" 200 -
+[14/19] browser-tests\common.spec.js:56:3 › CT14: invalid submission preserves task list and counters
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:33] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:33] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:33] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:33] "GET /logic.js HTTP/1.1" 200 -
+
+[15/19] browser-tests\common.spec.js:56:3 › CT15: invalid submission preserves task list and counters
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET / HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET /logic.js HTTP/1.1" 200 -
+
+[16/19] browser-tests\common.spec.js:56:3 › CT16: invalid submission preserves task list and counters
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET / HTTP/1.1" 200 -
+
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET /style.css HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET /logic.js HTTP/1.1" 200 -
+
+[17/19] browser-tests\common.spec.js:68:1 › CT17: title length 100 and subject length 50 succeed
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET /logic.js HTTP/1.1" 200 -
+
+[18/19] browser-tests\common.spec.js:78:1 › CT18: repeated identical valid submissions append two tasks
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:34] "GET /logic.js HTTP/1.1" 200 -
+
+[19/19] browser-tests\common.spec.js:88:1 › CT19: HTML-like input is displayed literally without injection
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:35] "GET / HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:35] "GET /style.css HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:35] "GET /app.js HTTP/1.1" 200 -
+
+[WebServer] 127.0.0.1 - - [30/Nov/2026 22:41:35] "GET /logic.js HTTP/1.1" 200 -
+
+  19 passed (7.9s)

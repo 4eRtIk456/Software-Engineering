@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "test": "node --test tests.js",
-    "test:browser": "playwright test"
+    "test:browser": "playwright test browser-tests/studyflow.spec.js",
+    "test:common": "playwright test browser-tests/common.spec.js"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1"
